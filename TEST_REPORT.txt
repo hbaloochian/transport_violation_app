@@ -1,0 +1,3 @@
+compileall=PASS
+unittest: run=4, failures=0, errors=0
+Scope: SQLite persistence and HTTPS URL validation. Real camera/GPS/audio, ONNX inference, Android build and organization APIs not tested.
